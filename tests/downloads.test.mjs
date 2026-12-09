@@ -10,7 +10,7 @@ test('download export includes every registered CV in both languages without pri
     assert.match(profile.downloadName, /^[A-Za-z0-9_]+$/)
     for (const lang of ['en', 'ru']) {
       const cv = profile.content[lang]
-      assert.deepEqual(cv.jobs.map(job => job.bullets.length), [10, 2, 3, 3])
+      assert.deepEqual(cv.jobs.map(job => job.bullets.length), [12, 2, 3, 3])
       assert.ok(cv.aboutParagraphs.length)
       assert.ok(profile.toolkit.flatMap(group => group.skills).includes('Npgsql'))
     }
